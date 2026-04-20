@@ -1,4 +1,4 @@
-# AI Sentiment Analysis Pro 🚀
+# Sentiment Analysis Pro 🚀
 
 A professional, full-screen web application built with **Python (Flask)** and **Natural Language Processing (TextBlob)**. This tool analyzes the emotional tone of any given text and provides real-time feedback on Polarity and Subjectivity using a modern Glassmorphism UI.
 
